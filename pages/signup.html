@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Signup - DigiStore</title>
+
+<link rel="stylesheet" href="../css/signup.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- BACKGROUND GLOW -->
+<div class="bg"></div>
+
+<!-- AUTH BOX -->
+<div class="auth-container">
+
+  <h2>Create Account</h2>
+
+  <input type="text" id="name" placeholder="Full Name">
+
+  <input type="email" id="email" placeholder="Email Address">
+
+  <input type="password" id="password" placeholder="Password">
+
+  <button onclick="signupUser()">
+    Sign Up
+  </button>
+
+  <a href="login.html">
+    Already have an account? Login
+  </a>
+
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script type="module" src="../js/signup.js"></script>
+
+</body>
+</html>

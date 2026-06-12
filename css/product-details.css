@@ -1,0 +1,83 @@
+/* Container scroll setup */
+.product-slider {
+    display: flex;
+    gap: 10px; /* গ্যাপ একটু কমিয়েছি */
+    overflow-x: auto;
+    padding: 0 16px;
+    scrollbar-width: none;
+}
+.product-slider::-webkit-scrollbar { display: none; }
+
+/* Product Card - অর্ধেক ছোট করা হয়েছে */
+.product-card {
+    min-width: 110px; /* আগের 200px থেকে কমিয়ে 110px করা হয়েছে */
+    background: #1a1a2a;
+    border-radius: 12px; /* রেডিয়াস ছোট করা */
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    cursor: pointer;
+    transition: 0.3s;
+    padding: 6px; /* প্যাডিং কমানো হয়েছে */
+}
+
+.product-card:hover {
+    transform: translateY(-3px);
+    border-color: #a855f7;
+}
+
+/* Image Block - ছোট কার্ডের সাথে ফিট করা */
+.product-image {
+    width: 100%;
+    height: 90px; /* হাইট কমিয়ে ছোট করা হয়েছে */
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Info Area */
+.product-info {
+    padding: 6px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.product-info h3 {
+    font-size: 11px; /* ফন্ট সাইজ ছোট */
+    color: white;
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.seller-info {
+    font-size: 9px; /* সেলার নাম আরও ছোট */
+    color: #8b8b9b;
+}
+
+.price-rating {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 4px;
+}
+
+.price {
+    font-weight: bold;
+    color: white;
+    font-size: 12px; /* প্রাইস ফন্ট সাইজ */
+}
+
+.rating {
+    font-size: 9px;
+    color: #ffc107;
+}

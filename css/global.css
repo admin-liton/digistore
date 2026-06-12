@@ -1,0 +1,145 @@
+/* ===== PREMIUM COMPACT UI ===== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(to bottom,#050816,#091028);
+color:white;
+overflow-x:hidden;
+padding-bottom:82px;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:14px 16px;
+position:sticky;
+top:0;
+z-index:999;
+background:rgba(5,8,22,.92);
+backdrop-filter:blur(12px);
+}
+
+.top-left,
+.top-right{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.menu-btn{
+font-size:20px;
+}
+
+.logo{
+font-size:21px;
+font-weight:700;
+letter-spacing:.3px;
+}
+
+.logo span{
+color:#A855F7;
+}
+
+.login-btn{
+height:34px;
+padding:0 16px;
+border:none;
+border-radius:12px;
+background:linear-gradient(145deg,#7C3AED,#9333EA);
+color:white;
+font-size:13px;
+font-weight:500;
+box-shadow:0 0 15px rgba(124,58,237,.4);
+}
+
+.cart-btn{
+position:relative;
+font-size:20px;
+}
+
+.cart-btn span{
+position:absolute;
+top:-5px;
+right:-7px;
+width:16px;
+height:16px;
+border-radius:50%;
+background:#A855F7;
+font-size:10px;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.bottom-nav{
+position:fixed;
+bottom:0;
+left:0;
+width:100%;
+height:64px;
+background:rgba(11,17,32,.96);
+backdrop-filter:blur(15px);
+border-top:1px solid rgba(255,255,255,.04);
+display:flex;
+justify-content:space-around;
+align-items:center;
+z-index:999;
+}
+
+.bottom-nav a{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:3px;
+font-size:10px;
+text-decoration:none;
+color:#94A3B8;
+}
+
+.bottom-nav .active{
+color:#A855F7;
+}
+
+.search-area{
+display:flex;
+gap:10px;
+padding:0 16px;
+margin-top:2px;
+}
+
+.search-box{
+flex:1;
+}
+
+.search-box input{
+width:100%;
+height:46px;
+border:none;
+outline:none;
+border-radius:15px;
+background:#111827;
+padding:0 15px;
+font-size:13px;
+color:white;
+}
+
+.search-btn{
+width:48px;
+height:46px;
+border:none;
+border-radius:15px;
+background:linear-gradient(145deg,#7C3AED,#9333EA);
+color:white;
+font-size:17px;
+box-shadow:0 0 14px rgba(124,58,237,.35);
+}
+

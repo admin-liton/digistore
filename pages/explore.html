@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore - DigiStore</title>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/sidebar-menu.css">
+    <link rel="stylesheet" href="../css/product-card.css">
+    <link rel="stylesheet" href="../css/explore.css">
+</head>
+<body>
+     <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="top-left">
+            <div class="menu-btn" onclick="openMenu()">☰</div>
+            <div class="logo">Digi<span>Store</span></div>
+        </div>
+        <div class="top-right">
+            <a href="cart.html" class="cart-btn" style="text-decoration:none; color:white;">🛒 <span>0</span></a>
+        </div>
+    </nav>
+
+
+    <div class="overlay" id="overlay" onclick="closeMenu()"></div>
+    
+    <!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <h2>Digi<span>Store</span></h2>
+    <span onclick="closeMenu()">✖</span>
+  </div>
+  <!-- MAIN -->
+<a href="index.html">🏠 Home</a>
+<a href="pages/orders.html">📦 My Orders</a>
+  <hr>
+  <!-- SELLER SYSTEM -->
+<a href="pages/profile.html">👤 Profile</a>
+<a href="pages/seller-dashboard.html">💰 Seller Dashboard</a>
+<a href="pages/upload-product.html">📤 Upload Product</a>
+<a href="pages/my-products.html">📦 My Products</a>
+  <hr>
+  <!-- FINANCE SYSTEM -->
+<a href="pages/earnings.html">💵 Seller Earnings</a>
+<a href="pages/deposit.html">➕ Deposit</a>
+<a href="pages/withdraw.html">🏧 Withdraw</a>
+  <hr>
+  <!-- SUPPORT -->
+<a href="pages/settings.html">⚙️ Settings</a>
+<a href="pages/help.html">❓ Help / Support</a>
+  <hr>
+  <!-- ACCOUNT -->
+<a href="#">🚪 Logout</a>
+</div>
+ 
+    <!-- সার্চ ইনপুট (ক্লিক করলে ওভারলে খুলবে) -->
+    <div style="padding: 10px 16px;">
+        <input type="text" id="searchInputMain" placeholder="Search products..." onclick="openSearch()" readonly style="width:100%; padding:12px; border-radius:12px; background:#111827; border:1px solid #374151; color:white;">
+    </div>
+
+    <section class="explore-grid" id="productContainer">
+        <!-- প্রোডাক্ট এখানে লোড হবে -->
+    </section>
+
+    <!-- সার্চ ওভারলে -->
+    <div class="search-overlay" id="searchOverlay" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:#050816; z-index:2000; padding:20px;">
+        <div style="max-width:500px; margin:auto;">
+            <div style="display:flex; align-items:center; gap:10px; margin-bottom:20px;">
+                <input id="searchInput" type="text" onkeyup="searchProducts(this.value)" placeholder="Type to search..." style="width:100%; padding:12px; border-radius:12px; background:#111827; color:white; border:none;">
+                <span onclick="closeSearch()" style="cursor:pointer; color:white;">✖</span>
+            </div>
+            <div id="searchResults" class="explore-grid"></div>
+        </div>
+    </div>
+
+    <!-- BOTTOM NAV -->
+    <div class="bottom-nav">
+        <a href="../index.html">🏠 <span>Home</span></a>
+        <a href="explore.html">🔍 <span>Browse</span></a>
+        <a href="orders.html">📦 <span>Orders</span></a>
+        <a href="wishlist.html" class="active">❤️ <span>Wishlist</span></a>
+        <a href="profile.html">👤 <span>Profile</span></a>
+    </div>
+
+    <script src="../js/app.js"></script>
+    <script type="module" src="../js/firebase.js"></script>
+    <script type="module" src="../js/products.js"></script>
+    <script type="module" src="../js/search.js"></script>
+</body>
+</html>

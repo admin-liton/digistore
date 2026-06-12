@@ -1,0 +1,15 @@
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+    }
+
+    .navbar{
+        padding:0 15px;
+    }
+
+}

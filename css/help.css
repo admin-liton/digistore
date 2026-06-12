@@ -1,0 +1,7 @@
+.help-container { padding: 20px 16px; max-width: 500px; margin: auto; }
+.help-section { background: #111827; padding: 20px; border-radius: 16px; margin-bottom: 20px; border: 1px solid rgba(255,255,255,0.05); }
+.help-section h3 { font-size: 15px; margin-bottom: 15px; color: #A855F7; }
+.faq-item { margin-bottom: 15px; padding-bottom: 10px; border-bottom: 1px solid #1E293B; }
+.faq-item p { font-size: 14px; margin: 5px 0; }
+.faq-ans { color: #94A3B8; font-size: 13px; }
+.contact-btn { display: block; width: 100%; padding: 12px; background: #7C3AED; color: white; text-align: center; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 14px; }

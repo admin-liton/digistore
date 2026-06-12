@@ -1,0 +1,142 @@
+.upload-page{
+  min-height:100vh;
+  background:#070b18;
+  color:white;
+  font-family:Arial,sans-serif;
+  padding:20px;
+}
+
+/* HEADER */
+
+.upload-header{
+  margin-bottom:30px;
+}
+
+.upload-header h1{
+  font-size:24px;
+  font-weight:700;
+}
+
+.upload-header h1 span{
+  color:#9333ea;
+}
+
+/* FORM */
+
+.upload-form{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+/* INPUT GROUP */
+
+.input-group{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.input-group label{
+  font-size:14px;
+  color:#cbd5e1;
+}
+
+/* INPUTS */
+
+.input-group input,
+.input-group textarea,
+.input-group select{
+  width:100%;
+  background:#10182b;
+  border:1px solid #1d2948;
+  border-radius:18px;
+  padding:16px;
+  color:white;
+  font-size:14px;
+  outline:none;
+  transition:.3s;
+}
+
+/* TEXTAREA */
+
+.input-group textarea{
+  min-height:120px;
+  resize:none;
+}
+
+/* PLACEHOLDER */
+
+.input-group input::placeholder,
+.input-group textarea::placeholder{
+  color:#64748b;
+}
+
+/* FOCUS EFFECT */
+
+.input-group input:focus,
+.input-group textarea:focus,
+.input-group select:focus{
+  border-color:#9333ea;
+  box-shadow:0 0 10px rgba(147,51,234,.3);
+}
+
+/* FILE INPUT */
+
+.input-group input[type="file"]{
+  padding:14px;
+  cursor:pointer;
+}
+
+/* SELECT */
+
+.input-group select{
+  cursor:pointer;
+}
+
+/* BUTTON */
+
+.upload-btn{
+  width:100%;
+  height:58px;
+  border:none;
+  border-radius:18px;
+  background:linear-gradient(135deg,#9333ea,#6d28d9);
+  color:white;
+  font-size:16px;
+  font-weight:700;
+  cursor:pointer;
+  transition:.3s;
+  margin-top:10px;
+}
+
+.upload-btn:hover{
+  transform:translateY(-2px);
+  opacity:.95;
+}
+
+/* MOBILE */
+
+@media(max-width:480px){
+
+  .upload-page{
+    padding:18px;
+  }
+
+  .upload-header h1{
+    font-size:22px;
+  }
+
+  .input-group input,
+  .input-group textarea,
+  .input-group select{
+    font-size:13px;
+    padding:15px;
+  }
+
+  .upload-btn{
+    height:55px;
+    font-size:15px;
+  }
+
+}

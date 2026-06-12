@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Order Details - DigiStore</title>
+
+<link rel="stylesheet" href="../css/global.css">
+<link rel="stylesheet" href="../css/home.css">
+<link rel="stylesheet" href="../css/order-details.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- NAVBAR (same as home) -->
+<nav class="navbar">
+
+<div class="top-left">
+
+<div class="menu-btn" onclick="history.back()">
+←
+</div>
+
+<div class="logo">
+Digi<span>Store</span>
+</div>
+
+</div>
+
+<div class="top-right">
+
+<div class="cart-btn">
+🛒
+</div>
+
+</div>
+
+</nav>
+
+<!-- CONTENT -->
+<section id="orderContainer">
+  <div class="loading">Loading product...</div>
+</section>
+
+<!-- BOTTOM NAV (same style) -->
+<div class="bottom-nav">
+
+<a href="../index.html">🏠 <span>Home</span></a>
+
+<a href="explore.html">🔍 <span>Browse</span></a>
+
+<a href="orders.html" class="active">📦 <span>Orders</span></a>
+
+<a href="wishlist.html">❤️ <span>Wishlist</span></a>
+
+<a href="profile.html">👤 <span>Profile</span></a>
+
+</div>
+
+<script type="module" src="../js/firebase.js"></script>
+<script type="module" src="../js/order-details.js"></script>
+
+</body>
+</html>

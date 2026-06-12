@@ -1,0 +1,5 @@
+.deposit-container { padding: 20px 16px; max-width: 500px; margin: auto; }
+.input-group { margin-bottom: 20px; }
+.input-group label { display: block; margin-bottom: 8px; font-size: 13px; color: #94A3B8; }
+.input-group input { width: 100%; padding: 12px; border-radius: 12px; border: 1px solid #1E293B; background: #111827; color: white; }
+.submit-btn { width: 100%; padding: 14px; background: linear-gradient(145deg, #7C3AED, #9333EA); color: white; border: none; border-radius: 12px; font-weight: 600; cursor: pointer; }

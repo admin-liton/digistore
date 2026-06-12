@@ -1,0 +1,46 @@
+.earnings-container { padding: 20px 16px; }
+
+.balance-card { 
+    background: linear-gradient(145deg, #111827, #0F172A); 
+    padding: 20px; 
+    border-radius: 20px; 
+    border: 1px solid rgba(255,255,255,0.05);
+    margin-bottom: 25px; 
+}
+
+.balance-card h3 { font-size: 13px; color: #94A3B8; margin-bottom: 8px; }
+
+.balance-row { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.balance-row p { 
+    font-size: 28px; 
+    font-weight: 700; 
+    color: #A855F7; 
+    margin: 0; 
+}
+
+.withdraw-btn {
+    padding: 10px 20px;
+    background: linear-gradient(145deg, #7C3AED, #9333EA);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 13px;
+    box-shadow: 0 4px 10px rgba(124, 58, 237, 0.3);
+}
+
+.history-item { 
+    background: #111827; 
+    padding: 15px; 
+    border-radius: 12px; 
+    display: flex; 
+    justify-content: space-between; 
+    margin-bottom: 10px; 
+    border: 1px solid rgba(255,255,255,0.05); 
+}

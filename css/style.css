@@ -1,0 +1,142 @@
+/* ===== PREMIUM COMPACT UI ===== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(to bottom,#050816,#091028);
+color:white;
+overflow-x:hidden;
+padding-bottom:82px;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:14px 16px;
+position:sticky;
+top:0;
+z-index:999;
+background:rgba(5,8,22,.92);
+backdrop-filter:blur(12px);
+}
+
+.top-left,
+.top-right{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.menu-btn{
+font-size:20px;
+}
+
+.logo{
+font-size:21px;
+font-weight:700;
+letter-spacing:.3px;
+}
+
+.logo span{
+color:#A855F7;
+}
+
+.login-btn{
+height:34px;
+padding:0 16px;
+border:none;
+border-radius:12px;
+background:linear-gradient(145deg,#7C3AED,#9333EA);
+color:white;
+font-size:13px;
+font-weight:500;
+box-shadow:0 0 15px rgba(124,58,237,.4);
+}
+
+.cart-btn{
+position:relative;
+font-size:20px;
+}
+
+.cart-btn span{
+position:absolute;
+top:-5px;
+right:-7px;
+width:16px;
+height:16px;
+border-radius:50%;
+background:#A855F7;
+font-size:10px;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* ===== SEARCH ===== */
+
+
+
+/* ===== HERO ===== */
+
+
+
+/* ===== EXPLORE PAGE ===== */
+
+
+
+/* ===== PRODUCT DETAILS ===== */
+
+
+
+/* =========================
+   CATEGORIES PAGE ONLY
+========================= */
+
+
+
+/* =========================
+   ORDERS PAGE
+========================= */
+
+
+/* =========================
+   SEARCH PAGE
+========================= */
+
+
+
+
+/* =========================
+   ALL SELLERS PAGE
+========================= */
+
+
+
+/* =========================
+   SIDEBAR MENU (DARK NEON)
+========================= */
+
+/* OVERLAY */
+
+
+
+/* =====================================
+   HORIZONTAL PRODUCT SLIDER
+===================================== */
+
+
+/* =====================================
+   PRODUCT CARD
+===================================== */
+
+
+/* EXPLORE PAGE GRID */
+
